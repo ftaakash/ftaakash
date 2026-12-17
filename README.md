@@ -44,7 +44,7 @@
 ### 📈 Telemetry (the honest kind)
 
 <p align="center">
-  <img height="165" src="./assets/streak.svg?v=1797447353" />
+  <img height="165" src="./assets/streak.svg?v=1797536655" />
 </p>
 
 ---
